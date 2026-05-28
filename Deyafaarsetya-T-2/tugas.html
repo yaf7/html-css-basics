@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+</head>
+<body>
+    <h1>Selamat Datang Netizen</h1>
+    <p>Sudahkah Anda mempunyai akun anggota?</p>
+    <button><a href="signup.html">Klik </a><p>untuk mendaftar</p></button>
+    
+    <button><a href="login.html">Jika sudah ayo log in!</a></button>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+    <h1>-Pendaftaran-</h1>
+    <form action="/submit_registration" method="post">
+        <label for="name">Nama:</label>
+        <input type="text" id="name" name="name" required><br><br>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required><br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="birthday">Tanggal Lahir:</label>
+        <input type="date" id="birthday" name="birthday" required><br><br>
+        <label for="gender">Jenis kelamin:</label>
+        <input type="radio" id="male" name="gender" value="male" checked>
+        <label for="male">Laki-laki</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Perempuan</label><br><br>
+        <label for="address">Alamat:</label><br>
+        <textarea id="address" name="address" rows="4" cols="50" required></textarea><br><br>
+        <label for="province">Provinsi:</label>
+        <select id="province" name="province">
+            <option value="jawa-timur">Jawa Timur</option>
+            <!-- Add other provinces here -->
+        </select><br><br>
+        <label for="city">Kota:</label>
+        <input type="text" id="city" name="city" required><br><br>
+        <label for="zip-code">Kode Pos:</label>
+        <input type="text" id="zip-code" name="zip-code" required><br><br>
+        <button type="submit">kirim</button>
+        <button type="button" onclick="history.back()">Kembali</button>
+    </form>
+</body>
+</html>
+</body>
+</html>

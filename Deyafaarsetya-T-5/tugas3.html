@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>Tugas No. 3</title>
+    </head>
+    <body>
+        <script language="JavaScript">
+            const pi = 22/7;
+            const r = 7;   
+            const p = 10;
+            const l = 4;
+            const a = 5;
+            const t = 6;
+
+            function calculateResult(choice) {
+                switch (choice) {   
+                case 1:
+                    return pi * r * r ; 
+                case 2:
+                    return  p * l; 
+                case 3:
+                    return (1 / 2) * a * t; 
+                default:
+                    return "Pilihan Tidak Valid";
+                }
+            }
+
+            let choice = prompt("masukkan pilihan (1-4): ");
+
+            choice = parseInt(choice);
+
+            let result = calculateResult(choice);
+
+            document.write("Hasil dari perkaliannya adalah : " + result);
+        </script>
+    </body>
+</html>
